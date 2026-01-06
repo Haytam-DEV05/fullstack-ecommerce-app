@@ -81,3 +81,7 @@ The `order_items` table is used to manage the relationship between orders and pr
 
 Developed by **Haytam Nefal**  
 Full-Stack Web Developer
+
+---
+
+![Alt text](/Front-End/design/image-design.png)
